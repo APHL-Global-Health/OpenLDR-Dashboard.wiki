@@ -163,7 +163,7 @@ if @Province is null and @District is null and @Facility is null
 Select 'All' Province,'All' District,'All' Facility, count(LabID) Tests
 ,sum(Positive) [Positive]
 ,count(LabID)-sum(Positive) Negative
-,cast(sum(Positive) as float)/count(LabID) PositvityRate
+,cast(sum(Positive) as float)/count(LabID) PositivityRate
 ,AVG(TAT) AverageTAT
 from dbo.EID
 where cast(TestedDate as date) between @StDate and @EDate
